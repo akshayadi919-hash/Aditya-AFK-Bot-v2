@@ -7,8 +7,8 @@
   },
   "server": {
     "ip": "ellamariyano-8x16.aternos.me",
-    "port": 19643,
-    "version": "1.26.3"
+    "port":19643,
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
